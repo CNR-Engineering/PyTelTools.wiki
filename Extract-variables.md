@@ -57,8 +57,8 @@ The abbreviations used below are described in [[notations of variables|Notations
 | QSY     | DEBIT SOL EN Y   | SOLID DIS IN Y   | M2/S             |           |         | QSY          | 
 | EV      | EVOLUTION        | EVOLUTION        | M                |           | E       |              | 
 | EV      | EVOLUTION FOND   | BED EVOLUTION    | M                |           |         | DZF          | 
-| KS      | RUGOSITE TOTALE  | RUGO++           | M                |           | KS      |              | 
-| MU      | CORR FROTT PEAU  | FROT MU++        |                  |           | MU      |              | 
+| KS      | RUGOSITE TOTALE  | RUGOSITE TOTALE  | M                |           | KS      |              | 
+| MU      | CORR FROTT PEAU  | FROT. PEAU MU    |                  |           | MU      |              | 
 | D50     | DIAMETRE MOYEN   | MEAN DIAMETER    | M                |           | D50     |              | 
 | UWB     | VITESSE FOND     | BOTTOM VELOCITY  | M/S              |           | UWB     |              | 
 | QSBL    | QS CHARRIAGE     | QS BEDLOAD       | M2/S             |           | QSBL    |              | 
