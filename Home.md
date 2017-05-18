@@ -1,1 +1,1 @@
-[PDF documentation](https://goo.gl/7SQ7Hr)
+[PDF documentation](https://github.com/CNR-Engineering/TelTools_media/blob/master/untitled%20(2).pdf)
