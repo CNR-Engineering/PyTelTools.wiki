@@ -9,4 +9,4 @@
 The abbreviations used below are described in [[notations of variables|Notations of variables]]
 
 
-[[Computable variables | https://github.com/CNR-Engineering/TelTools_media/blob/master/equations.pdf]]
+[[Computable variables (PDF)| https://github.com/CNR-Engineering/TelTools_media/blob/master/equations.pdf]]
