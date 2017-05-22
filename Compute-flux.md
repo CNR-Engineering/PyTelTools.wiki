@@ -1,0 +1,97 @@
+* <a href="File formats#Serafin">load 2D Serafin file</a>
+* load file (<a href="File formats#shp">shp</a> or <a href="File formats#i2s">i2s</a> file format) with a set of polylines
+* select flux computation and time sampling
+
+## Possible flux computations
+
+Depending on variables which are in input Serafin files, following flux computations are available:
+<table>
+	<tr>
+		<th>(X, Y) Vector field</th>
+		<th>Heigth</th>
+		<th>Scalar</th>
+		<th>Result</th>
+		<th>Unit</th>
+	</tr>
+	<tr>
+		<td>(U, V)</td>
+		<td>H</td>
+		<td>-</td>
+		<td rowspan="4">Liquid flux</td>
+		<td rowspan="4">m3/s</td>
+	</tr>
+	<tr>
+		<td>(I, J)</td>
+		<td>-</td>
+		<td>-</td>
+	</tr>
+	<tr>
+		<td>-</td>
+		<td>H</td>
+		<td>M</td>
+	</tr>
+	<tr>
+		<td>-</td>
+		<td>-</td>
+		<td>Q</td>
+	</tr>
+	<tr>
+		<td>(QSX, QSY)</td>
+		<td>-</td>
+		<td>-</td>
+		<td rowspan="3">Total solid flux</td>
+		<td rowspan="3">m3/s</td>
+	</tr>
+	<tr>
+		<td>-</td>
+		<td>-</td>
+		<td>QS</td>
+	</tr>
+	<tr>
+		<td>-</td>
+		<td>-</td>
+		<td>QS CLASS *</td>
+	</tr>
+	<tr>
+		<td>(QSBLX, QSBLY)</td>
+		<td>-</td>
+		<td>-</td>
+		<td rowspan="3">Bed load solid flux</td>
+		<td rowspan="3">m3/s</td>
+	</tr>
+	<tr>
+		<td>-</td>
+		<td>-</td>
+		<td>QSBL</td>
+	</tr>
+	<tr>
+		<td>-</td>
+		<td>-</td>
+		<td>QS BEDLOAD CL*</td>
+	</tr>
+	<tr>
+		<td>(QSSUSPX, QSSUPY)</td>
+		<td>-</td>
+		<td>-</td>
+		<td rowspan="3">Suspension solid flux</td>
+		<td rowspan="3">m3/s</td>
+	</tr>
+	<tr>
+		<td>-</td>
+		<td>-</td>
+		<td>QSSUSP</td>
+	</tr>
+	<tr>
+		<td>-</td>
+		<td>-</td>
+		<td>QS SUSP. CL*</td>
+	</tr>
+	<tr>
+		<td>(U, V)</td>
+		<td>H</td>
+		<td>T</td>
+		<td>Solid flux</td>
+		<td>kg/s</td>
+	</tr>
+</table>
+* is the index of the sediment in case of multi-class approch. 
