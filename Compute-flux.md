@@ -1,6 +1,9 @@
-* <a href="File formats#Serafin">load 2D Serafin file</a>
+* load <a href="File formats#Serafin">2D Serafin file</a>
 * load file (<a href="File formats#shp">shp</a> or <a href="File formats#i2s">i2s</a> file format) with a set of polylines
-* select flux computation and time sampling
+* select [flux computation](#Possible_flux_computations) (and specify optional time sampling)
+* export temporal fluxes
+
+Polylines are numbered from the input file order starting at 1.
 
 ## Possible flux computations
 
