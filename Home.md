@@ -1,1 +1,104 @@
-[PDF documentation](https://github.com/CNR-Engineering/TelTools_media/blob/master/latex/definitions.pdf)
+Installation and usage procedure are described on [README](https://github.com/CNR-Engineering/TelTools/blob/master/README.md).
+
+Developper documentation is provided online at https://cnr-engineering.github.io/TelTools/.
+
+
+# List of tools
+<table>
+  <tr>
+    <th>Tool</th>
+    <th>Inputs/options</th>
+    <th>Outputs</th>
+    <th>Visualization</th>
+  </tr>
+  <tr>
+    <td><strong><a href="../Extract variables">Extract variables</a></strong> : compute common derived variables and subset time frames</td>
+    <td>Files:
+      <ul>
+        <li>2D Serafin</li>
+        <li>Line sets (i2s/shp)</li>
+      </ul>
+    </td>
+    <td>2D Serafin</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td><strong><a href="../Temporal analysis">Temporal analysis</a></strong></td>
+    <td>Possible analysis in each node
+      <ul>
+        <li>maximum, minimum or mean</li>
+        <li>arrival and duration</li>
+      </ul>
+      File: 2D Serafin
+    </td>
+    <td>2D Serafin (unique frame)</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td><strong><a href="../Interpolate on points">Interpolate on points</a></strong></td>
+    <td>
+      <ul>
+        <li>a</li>
+        <li>b</li>
+      </ul>
+    </td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td><strong><a href="../Interpolate along lines">Interpolate along lines</a></strong></td>
+    <td>
+      <ul>
+        <li>a</li>
+        <li>b</li>
+      </ul>
+    </td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td><strong><a href="../Project along lines">Project along lines</a></strong></td>
+    <td>
+      <ul>
+        <li>a</li>
+        <li>b</li>
+      </ul>
+    </td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td><strong><a href="../Compute flux">Compute flux</a></strong> across sections</td>
+    <td>Files:
+      <ul>
+        <li>2D Serafin</li>
+        <li>Polyline sets (i2s/shp)</li>
+      </ul>
+    </td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td><strong><a href="../Compute volume">Compute volume</a></strong> in polygons</td>
+    <td>
+      <ul>
+        <li>2D Serafin</li>
+        <li>Polygons sets (i2s/shp)</li>
+      </ul>
+    </td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td><strong><a href="../Compare two results">Compare two results</a></strong></td>
+    <td>
+      <ul>
+        <li>a</li>
+        <li>b</li>
+      </ul>
+    </td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+</table>
+

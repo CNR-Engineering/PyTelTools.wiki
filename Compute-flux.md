@@ -1,6 +1,6 @@
 * load <a href="File formats#Serafin">2D Serafin file</a>
 * load file (<a href="File formats#shp">shp</a> or <a href="File formats#i2s">i2s</a> file format) with a set of polylines
-* select [flux computation](#Possible_flux_computations) (and specify optional time sampling)
+* select [flux computation](#possible-flux-computations) (and specify optional time sampling)
 * export temporal fluxes
 
 Polylines are numbered from the input file order starting at 1.
@@ -97,4 +97,4 @@ Depending on variables which are in input Serafin files, following flux computat
 		<td>kg/s</td>
 	</tr>
 </table>
-* is the index of the sediment in case of multi-class approch. 
+* is the index of the sediment in case of multi-class approch.
