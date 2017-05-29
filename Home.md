@@ -42,7 +42,7 @@ Developper documentation is provided online at https://cnr-engineering.github.io
         <li>Points set (shp)</li>
       </ul>
     </td>
-    <td>**CSV **(variables and points as column, time as row)</td>
+    <td><strong>CSV</strong> (variables and points as column, time as row)</td>
     <td>-</td>
   </tr>
   <tr>
@@ -80,8 +80,8 @@ Developper documentation is provided online at https://cnr-engineering.github.io
         <li>Polyline sets (i2s/shp)</li>
       </ul>
     </td>
-    <td>**CSV**</td>
-    <td>-</td>
+    <td><strong>CSV</strong> (sections as column and time as row)</td>
+    <td>Temporal graph with multiple sections (as color)</td>
   </tr>
   <tr>
     <td><strong><a href="../Compute volume">Compute volume</a></strong> in polygons</td>
@@ -91,8 +91,8 @@ Developper documentation is provided online at https://cnr-engineering.github.io
         <li>Polygons sets (i2s/shp)</li>
       </ul>
     </td>
-    <td>**CSV**</td>
-    <td>Temporal graph with multiple sections (as color)</td>
+    <td><strong>CSV</strong> (polygons as column and time as row)</td>
+    <td>Temporal graph with multiple polygons (as color)</td>
   </tr>
   <tr>
     <td><strong><a href="../Compare two results">Compare two results</a></strong></td>
@@ -103,6 +103,11 @@ Developper documentation is provided online at https://cnr-engineering.github.io
       </ul>
     </td>
     <td>-</td>
-    <td>Temporal graph with multiple polygons (as color)</td>
+    <td>
+      <ul>
+        <li>MAD (and BSS) evolution</li>
+        <li>EWSD distribution</li>
+      </ul>
+    </td>
   </tr>
 </table>
