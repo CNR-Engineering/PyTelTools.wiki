@@ -12,7 +12,7 @@ Developper documentation is provided online at https://cnr-engineering.github.io
     <th>Visualization</th>
   </tr>
   <tr>
-    <td><strong><a href="../Extract variables">Extract variables</a></strong> : compute common derived variables and subset time frames</td>
+    <td><strong><a href="Extract variables">Extract variables</a></strong> : compute common derived variables and subset time frames</td>
     <td>Files:
       <ul>
         <li>2D Serafin</li>
@@ -23,7 +23,7 @@ Developper documentation is provided online at https://cnr-engineering.github.io
     <td>-</td>
   </tr>
   <tr>
-    <td><strong><a href="../Temporal analysis">Temporal analysis</a></strong></td>
+    <td><strong><a href="Temporal analysis">Temporal analysis</a></strong></td>
     <td>Possible analysis in each node:
       <ul>
         <li>maximum, minimum or mean</li>
@@ -35,7 +35,7 @@ Developper documentation is provided online at https://cnr-engineering.github.io
     <td>-</td>
   </tr>
   <tr>
-    <td><strong><a href="../Interpolate on points">Interpolate on points</a></strong></td>
+    <td><strong><a href="Interpolate on points">Interpolate on points</a></strong></td>
     <td>Files:
       <ul>
         <li>2D Serafin</li>
@@ -46,7 +46,7 @@ Developper documentation is provided online at https://cnr-engineering.github.io
     <td>-</td>
   </tr>
   <tr>
-    <td><strong><a href="../Interpolate along lines">Interpolate along lines</a></strong></td>
+    <td><strong><a href="Interpolate along lines">Interpolate along lines</a></strong></td>
     <td>Files:
       <ul>
         <li>2D Serafin</li>
@@ -62,7 +62,7 @@ Developper documentation is provided online at https://cnr-engineering.github.io
     </td>
   </tr>
   <tr>
-    <td><strong><a href="../Project along lines">Project along lines</a></strong></td>
+    <td><strong><a href="Project along lines">Project along lines</a></strong></td>
     <td>Files:
       <ul>
         <li>2D Serafin</li>
@@ -73,7 +73,7 @@ Developper documentation is provided online at https://cnr-engineering.github.io
     <td>Multiple variables and lines (unique frame)</td>
   </tr>
   <tr>
-    <td><strong><a href="../Compute flux">Compute flux</a></strong> across sections</td>
+    <td><strong><a href="Compute flux">Compute flux</a></strong> across sections</td>
     <td>Files:
       <ul>
         <li>2D Serafin</li>
@@ -84,7 +84,7 @@ Developper documentation is provided online at https://cnr-engineering.github.io
     <td>Temporal graph with multiple sections (as color)</td>
   </tr>
   <tr>
-    <td><strong><a href="../Compute volume">Compute volume</a></strong> in polygons</td>
+    <td><strong><a href="Compute volume">Compute volume</a></strong> in polygons</td>
     <td>Files:
       <ul>
         <li>2D Serafin</li>
@@ -95,7 +95,7 @@ Developper documentation is provided online at https://cnr-engineering.github.io
     <td>Temporal graph with multiple polygons (as color)</td>
   </tr>
   <tr>
-    <td><strong><a href="../Compare two results">Compare two results</a></strong></td>
+    <td><strong><a href="Compare two results">Compare two results</a></strong></td>
     <td>Files:
       <ul>
         <li>2D Serafin</li>
