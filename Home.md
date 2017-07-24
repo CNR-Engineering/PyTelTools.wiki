@@ -110,4 +110,29 @@ Developper documentation is provided online at https://cnr-engineering.github.io
       </ul>
     </td>
   </tr>
+
+
+  <tr>
+    <td><strong><a href="Transform coordinate system">Transform coordinate system</a></strong></td>
+    <td>(Load configuration file)</td>
+    <td>(Save configuration file)</td>
+    <td>GUI to define systems and transformations</td>
+  </tr>
+  <tr>
+    <td><strong><a href="Convert geom file formats">Convert geom file formats</a></strong></td>
+    <td>Point or line sets</td>
+    <td>Depends on input</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td><strong><a href="Variable calculator">Variable calculator</a></strong></td>
+    <td>Files:
+      <ul>
+        <li>2D Serafin</li>
+        <li>Polygon (shp)<li>
+      </ul>
+    </td>
+    <td>2D Serafin</td>
+    <td>-</td>
+  </tr>
 </table>
