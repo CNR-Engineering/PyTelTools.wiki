@@ -14,3 +14,4 @@
     * [[Compare two results]]
     * [[Transform coordinate systems]]
     * [[Convert geom file formats]]
+    * [[Variable calculator]]
