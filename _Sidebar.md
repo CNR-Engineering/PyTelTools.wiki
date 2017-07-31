@@ -2,6 +2,7 @@
     * [[Home]]
     * [[File formats]]
     * [[Notations of variables]]
+    * [[Workflow]]
 * Tools
     * [[Extract variables]]
     * [[Temporal analysis]]
