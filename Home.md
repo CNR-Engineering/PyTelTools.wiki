@@ -12,14 +12,14 @@ Developper documentation is provided online at https://cnr-engineering.github.io
     <th>Visualization</th>
   </tr>
   <tr>
-    <td><strong><a href="Extract variables">Extract variables</a></strong> : compute common derived variables and subset time frames</td>
+    <td><strong><a href="Extract variables">Extract variables</a></strong>: compute common derived variables and subset time frames</td>
     <td>Files:
       <ul>
-        <li>2D Serafin</li>
+        <li>2D/3D Serafin</li>
         <li>Line sets (i2s/shp)</li>
       </ul>
     </td>
-    <td>2D Serafin</td>
+    <td>2D/3D Serafin</td>
     <td>-</td>
   </tr>
   <tr>
@@ -73,15 +73,15 @@ Developper documentation is provided online at https://cnr-engineering.github.io
     <td>Multiple variables and lines (unique frame)</td>
   </tr>
   <tr>
-    <td><strong><a href="Compute flux">Compute flux</a></strong> across sections</td>
+    <td><strong><a href="Projet mesh">Projet mesh</a></strong>: project B on A</td>
     <td>Files:
       <ul>
-        <li>2D Serafin</li>
-        <li>Polyline sets (i2s/shp)</li>
+        <li>(A) 2D/3D Serafin</li>
+        <li>(B) 2D/3D Serafin</li>
       </ul>
     </td>
-    <td><strong>CSV</strong> (sections as column and time as row)</td>
-    <td>Temporal graph with multiple sections (as color)</td>
+    <td>2D/3D Serafin</td>
+    <td>-</td>
   </tr>
   <tr>
     <td><strong><a href="Compute volume">Compute volume</a></strong> in polygons</td>
@@ -93,6 +93,17 @@ Developper documentation is provided online at https://cnr-engineering.github.io
     </td>
     <td><strong>CSV</strong> (polygons as column and time as row)</td>
     <td>Temporal graph with multiple polygons (as color)</td>
+  </tr>
+  <tr>
+    <td><strong><a href="Compute flux">Compute flux</a></strong> across sections</td>
+    <td>Files:
+      <ul>
+        <li>2D Serafin</li>
+        <li>Polyline sets (i2s/shp)</li>
+      </ul>
+    </td>
+    <td><strong>CSV</strong> (sections as column and time as row)</td>
+    <td>Temporal graph with multiple sections (as color)</td>
   </tr>
   <tr>
     <td><strong><a href="Compare two results">Compare two results</a></strong></td>
@@ -110,10 +121,8 @@ Developper documentation is provided online at https://cnr-engineering.github.io
       </ul>
     </td>
   </tr>
-
-
   <tr>
-    <td><strong><a href="Transform coordinate system">Transform coordinate system</a></strong></td>
+    <td><strong><a href="Transform coordinate system">Transform coordinate systems</a></strong></td>
     <td>(Load configuration file)</td>
     <td>(Save configuration file)</td>
     <td>GUI to define systems and transformations</td>
@@ -125,7 +134,7 @@ Developper documentation is provided online at https://cnr-engineering.github.io
     <td>-</td>
   </tr>
   <tr>
-    <td><strong><a href="Variable calculator">Variable calculator</a></strong></td>
+    <td><strong><a href="Variable Calculator">Variable Calculator</a></strong></td>
     <td>Files:
       <ul>
         <li>2D Serafin</li>
