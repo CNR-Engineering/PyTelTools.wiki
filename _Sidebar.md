@@ -2,7 +2,6 @@
     * [[Home]]
     * [[File formats]]
     * [[Notations of variables]]
-    * [[Workflow]]
 * Tools
     * [[Extract variables]]
     * [[Temporal analysis]]
@@ -15,4 +14,5 @@
     * [[Compare two results]]
     * [[Transform coordinate systems]]
     * [[Convert geom file formats]]
-    * [[Variable calculator]]
+    * [[Variable Calculator]]
+* [[Workflow]]
