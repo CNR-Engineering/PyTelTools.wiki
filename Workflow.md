@@ -33,7 +33,7 @@ Two tabs for a more complete automation:
   <tr>
     <td>Load Reference Serafin</td>
     <td>-</td>
-    <td>Serafin 2D single frame</td>
+    <td>Serafin 2D single frame (for <code>Project B on A</code>)</td>
   </tr>
   <tr>
     <td>Load 2D Polygons</td>
@@ -171,12 +171,7 @@ To load a Serafin file which is written by this tools, see `Write Serafin`.
   </tr>
   <tr>
     <td>Project B on A</td>
-    <td>
-      <p>
-        A) Serafin 2D<br />
-        B) Serafin 2D or Reference Serafin
-      </p>
-    </td>
+    <td><p>A) Serafin 2D or Reference Serafin<br />B) Serafin 2D</p></td>
     <td>-</td>
     <td>Write Serafin</td>
   </tr>
