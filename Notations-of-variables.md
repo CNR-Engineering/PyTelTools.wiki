@@ -93,7 +93,5 @@ Computable variables are presented with their equation in a [[separate document 
 | UD      | UD               | UD               | M/S              | UD        |
 | VD      | VD               | VD               | M/S              | VD        |
 | WD      | WD               | WD               | M/S              | WD        |
-| M       | VITESSE SCALAIRE | SCALAR VELOCITY  | M/S              | M         |
-| NU      | NU POUR VITESSE  | NU FOR VELOCITY  | M2/S             | NU        |
 | M       | VITESSE SCALAIRE | SCALAR VELOCITY  | M/S              | -         |
 | NU      | NU POUR VITESSE  | NU FOR VELOCITY  | M2/S             | -         |
