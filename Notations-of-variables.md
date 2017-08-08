@@ -1,4 +1,8 @@
+This page presents notations and abbreviation used by the software. The unique **variable identifier** corresponds to the column varID of tables below.
 
+Computable variables are presented with their equation in a [[separate document (PDF)|https://github.com/CNR-Engineering/TelTools_media/blob/master/latex/equations.pdf]]. See also [[Extract variables]].
+
+# 2D Variables
 
 | varID   | fr               | en               | unit             | Telemac2d | Sisyphe | 2D-Telemac3d | 
 |---------|------------------|------------------|------------------|-----------|---------|--------------| 
@@ -61,3 +65,35 @@
 | HD      | EPAISSEUR DU LIT | BED THICKNESS    | M                |           |         | HD           | 
 | EF      | FLUX D'EROSION   | EROSION FLUX     | KG/M2/S          |           |         | EF           | 
 | DF      | FLUX DE DEPOT    | DEPOSITION FLUX  | KG/M2/S          |           |         | DF           | 
+
+# 3D Variables
+
+| varID   | fr               | en               | unit             | Telemac3d |
+|---------|------------------|------------------|------------------|-----------|
+| Z       | COTE Z           | ELEVATION Z      | M                | Z         |
+| U       | VITESSE U        | VELOCITY U       | M/S              | U         |
+| V       | VITESSE V        | VELOCITY V       | M/S              | V         |
+| W       | VITESSE W        | VELOCITY W       | M/S              | W         |
+| NUX     | NUX POUR VITESSE | NUX FOR VELOCITY | M2/S             | NUX       |
+| NUY     | NUY POUR VITESSE | NUY FOR VELOCITY | M2/S             | NUY       |
+| NUZ     | NUZ POUR VITESSE | NUZ FOR VELOCITY | M2/S             | NUZ       |
+| K       | ENERGIE TURBULEN | TURBULENT ENERGY | JOULE/KG         | K         |
+| EPS     | DISSIPATION      | DISSIPATION      | WATT/KG          | EPS       |
+| RI      | NB DE RICHARDSON | RICHARDSON NUMB  |                  | RI        |
+| RHO     | DENSITE RELATIVE | RELATIVE DENSITY |                  | RHO       |
+| DP      | PRESSION DYNAMIQ | DYNAMIC PRESSURE | PA               | DP        |
+| PH      | PRESSION HYDROST | HYDROSTATIC PRES | PA               | PH        |
+| UCONV   | U CONVECTION     | U ADVECTION      | M/S              | UCONV     |
+| VCONV   | V CONVECTION     | V ADVECTION      | M/S              | VCONV     |
+| WCONV   | W CONVECTION     | W ADVECTION      | M/S              | WCONV     |
+| DM1     | DM1              | DM1              |                  | DM1       |
+| DHHN    | DHHN             | DHHN             | M                | DHHN      |
+| UCONVC  | UCONVC           | UCONVC           | M/S              | UCONVC    |
+| VCONVC  | VCONVC           | VCONVC           | M/S              | VCONVC    |
+| UD      | UD               | UD               | M/S              | UD        |
+| VD      | VD               | VD               | M/S              | VD        |
+| WD      | WD               | WD               | M/S              | WD        |
+| M       | VITESSE SCALAIRE | SCALAR VELOCITY  | M/S              | M         |
+| NU      | NU POUR VITESSE  | NU FOR VELOCITY  | M2/S             | NU        |
+| M       | VITESSE SCALAIRE | SCALAR VELOCITY  | M/S              | -         |
+| NU      | NU POUR VITESSE  | NU FOR VELOCITY  | M2/S             | -         |
