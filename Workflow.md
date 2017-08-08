@@ -9,6 +9,53 @@ Two tabs for a more complete automation:
   * tasks parallelization
 
 # List of tools
+
+## Input/Output
+
+### Load files
+
+<table>
+  <tr>
+    <th>Tools</th>
+    <th>Parameter(s)</th>
+    <th>Output</th>
+  </tr>
+  <tr>
+    <td>Load Serafin 2D</td>
+    <td>-</td>
+    <td>Serafin 2D</td>
+  </tr>
+  <tr>
+    <td>Load Serafin 3D</td>
+    <td>-</td>
+    <td>Serafin 3D</td>
+  </tr>
+  <tr>
+    <td>Load Reference Serafin</td>
+    <td>-</td>
+    <td>Serafin 2D single frame</td>
+  </tr>
+  <tr>
+    <td>Load 2D Polygons</td>
+    <td>-</td>
+    <td>2D Polygons</td>
+  </tr>
+  <tr>
+    <td>Load 2D Open Polylines</td>
+    <td>-</td>
+    <td>2D Open Polylines</td>
+  </tr>
+  <tr>
+    <td>Load 2D Points</td>
+    <td>-</td>
+    <td>2D Points</td>
+  </tr>
+</table>
+
+To load a Serafin file which is written by this tools, see `Write Serafin`.
+
+### Write files
+
 <table>
   <tr>
     <th>Tools</th>
@@ -17,64 +64,39 @@ Two tabs for a more complete automation:
     <th>Output</th>
   </tr>
   <tr>
-    <td colspan="6"><strong><em>Input/Output</em></strong></td>
-  </tr>
-  <tr>
-    <td>Load Serafin 2D</td>
-    <td>-</td>
-    <td>-</td>
-    <td>Serafin 2D</td>
-  </tr>
-  <tr>
-    <td>Load Serafin 3D</td>
-    <td>-</td>
-    <td>-</td>
-    <td>Serafin 3D</td>
-  </tr>
-  <tr>
-    <td>Load 2D Polygons</td>
-    <td>-</td>
-    <td>-</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Load 2D Open Polylines</td>
-    <td>-</td>
-    <td>-</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Load 2D Points</td>
-    <td>-</td>
-    <td>-</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Load Reference Serafin</td>
-    <td>-</td>
-    <td>-</td>
-    <td></td>
-  </tr>
-  <tr>
     <td>Write LandXML</td>
     <td>Serafin 2D single frame and single variable</td>
     <td>-</td>
-    <td></td>
+    <td>-</td>
   </tr>
   <tr>
     <td>Write shp</td>
     <td>Serafin 2D single frame</td>
     <td>-</td>
-    <td></td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td>Write vtk</td>
+    <td>Serafin 2D/3D</td>
+    <td>-</td>
+    <td>-</td>
   </tr>
   <tr>
     <td>Write Serafin</td>
     <td>Serafin 2D/3D</td>
     <td>-</td>
-    <td></td>
+    <td>Serafin 2D/3D</td>
   </tr>
+</table>
+
+## Basic operations
+
+<table>
   <tr>
-    <td colspan="6"><strong><em>Basic operations</em></strong></td>
+    <th>Tools</th>
+    <th>Input(s)</th>
+    <th>Parameter(s)</th>
+    <th>Output</th>
   </tr>
   <tr>
     <td>Select Variables</td>
@@ -116,16 +138,24 @@ Two tabs for a more complete automation:
     <td>Convert to Single Precision</td>
     <td>Serafin 2D/3D</td>
     <td>-</td>
-    <td></td>
+    <td>-</td>
   </tr>
   <tr>
     <td>Add Transformation</td>
     <td>Serafin 2D/3D</td>
     <td>transformation file and input/output reference frames</td>
-    <td></td>
+    <td>-</td>
   </tr>
+</table>
+
+## Operators
+
+<table>
   <tr>
-    <td colspan="6"><strong><em>Operators</em></strong></td>
+    <th>Tools</th>
+    <th>Input(s)</th>
+    <th>Parameter(s)</th>
+    <th>Output</th>
   </tr>
   <tr>
     <td>Max, Min, Mean</td>
@@ -147,35 +177,43 @@ Two tabs for a more complete automation:
         B) Serafin 2D or Reference Serafin
       </p>
     </td>
-    <td></td>
+    <td>-</td>
     <td>Write Serafin</td>
   </tr>
   <tr>
     <td>A Minus B</td>
     <td><p>A) Serafin 2D<br />B) Serafin 2D</p></td>
-    <td></td>
+    <td>-</td>
     <td>Write Serafin</td>
   </tr>
   <tr>
     <td>B Minus A</td>
     <td><p>A) Serafin 2D<br />B) Serafin 2D</p></td>
-    <td></td>
+    <td>-</td>
     <td>Write Serafin</td>
   </tr>
   <tr>
     <td>Max(A,B)</td>
     <td><p>A) Serafin 2D<br />B) Serafin 2D</p></td>
-    <td></td>
+    <td>-</td>
     <td>Write Serafin</td>
   </tr>
   <tr>
     <td>Min(A,B)</td>
     <td><p>A) Serafin 2D<br />B) Serafin 2D</p></td>
-    <td></td>
+    <td>-</td>
     <td>Write Serafin</td>
   </tr>
+</table>
+
+## Calculations
+
+<table>
   <tr>
-    <td colspan="6"><strong><em>Calculations</em></strong></td>
+    <th>Tools</th>
+    <th>Input(s)</th>
+    <th>Parameter(s)</th>
+    <th>Output</th>
   </tr>
   <tr>
     <td>Compute Arrival Duration</td>
@@ -213,8 +251,16 @@ Two tabs for a more complete automation:
     <td></td>
     <td></td>
   </tr>
+</table>
+
+## Visualization
+
+<table>
   <tr>
-    <td colspan="6"><strong><em>Visualization</em></strong></td>
+    <th>Tools</th>
+    <th>Input(s)</th>
+    <th>Parameter(s)</th>
+    <th>Output</th>
   </tr>
   <tr>
     <td>Show Mesh</td>
