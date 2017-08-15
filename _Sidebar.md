@@ -16,3 +16,8 @@
     * [[Convert geom file formats]]
     * [[Variable Calculator]]
 * [[Workflow]]
+    * [[Input/Output]]
+    * [[Basic operations]]
+    * [[Operators]]
+    * [[Calculations]]
+    * [[Visualization]]
