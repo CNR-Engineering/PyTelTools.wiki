@@ -211,7 +211,7 @@ To load a Serafin file which is written by this tools, see `Write Serafin`.
     <th>Output</th>
   </tr>
   <tr>
-    <td>[[#Compute Arrival Duration]]</td>
+    <td><a href="#compute-arrival-duration">Compute Arrival Duration</a></td>
     <td>Serafin 2D multiple frames</td>
     <td>
       <ul>
@@ -263,7 +263,7 @@ To load a Serafin file which is written by this tools, see `Write Serafin`.
     <th>Output</th>
   </tr>
   <tr>
-    <td>Show Mesh</td>
+    <td><a href="#show-mesh">Show Mesh</a></td>
     <td></td>
     <td></td>
     <td></td>
