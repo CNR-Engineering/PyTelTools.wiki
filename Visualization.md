@@ -65,12 +65,12 @@
     <td></td>
   </tr>
   <tr>
-    <td>Project Lines Plot</td>
+    <td><a href="#project-lines">Project Lines Plot</a></td>
     <td></td>
     <td></td>
   </tr>
   <tr>
-    <td><a href="vertical-cross-section">Vertical Cross Section</a></td>
+    <td><a href="#vertical-cross-section">Vertical Cross Section</a></td>
     <td><p>A) Serafin 3D<br />B) 2D Open Polylines</p></td>
     <td>
       <ul>
@@ -106,5 +106,11 @@ See https://matplotlib.org/examples/color/colormaps_reference.html to preview co
 # Visualize Vectors
 [[https://github.com/CNR-Engineering/TelTools_media/blob/master/gui/png/workflow_visualize_vectors.png|alt=Visualize Vectors]]
 
+# Project lines
+[[https://github.com/CNR-Engineering/TelTools_media/blob/master/gui/png/workflow_project_lines.png|alt=Project Lines]]
+
 # Vertical Cross Section
 [[https://github.com/CNR-Engineering/TelTools_media/blob/master/gui/png/workflow_vertical_cross_section.png|alt=Vertical Cross Section]]
+
+# Temporal profile 3D
+[[https://github.com/CNR-Engineering/TelTools_media/blob/master/gui/png/workflow_vertical_temporal_profile_3d.png|alt=Temporal profile 3D]]
