@@ -259,7 +259,7 @@ To load a Serafin file which is written by this tools, see `Write Serafin`.
   <tr>
     <th>Tools</th>
     <th>Input(s)</th>
-    <th>Parameter(s)</th>
+    <th>Option(s)</th>
   </tr>
   <tr>
     <td><a href="#show-mesh">Show Mesh</a></td>
@@ -327,7 +327,7 @@ To load a Serafin file which is written by this tools, see `Write Serafin`.
     </td>
   </tr>
   <tr>
-    <td>Vertical Temporal Profile 3D<td>
+    <td>Vertical Temporal Profile 3D</td>
     <td><p>A) Serafin 3D<br />B) 2D Points</p></td>
     <td>
       <ul>
