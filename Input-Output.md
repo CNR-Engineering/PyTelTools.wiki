@@ -1,6 +1,4 @@
-# Input/Output
-
-## Load files
+# Load files
 
 <table>
   <tr>
@@ -42,7 +40,7 @@
 
 To load a Serafin file which is written by this tools, see `Write Serafin` below.
 
-## Write files
+# Write files
 
 <table>
   <tr>
