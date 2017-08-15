@@ -268,17 +268,17 @@ To load a Serafin file which is written by this tools, see `Write Serafin`.
   </tr>
   <tr>
     <td>Locate Points</td>
-    <td><p>Serafin 2D/3D<br />2D Points</p></td>
+    <td><p>A) Serafin 2D/3D<br />B) 2D Points</p></td>
     <td>-</td>
   </tr>
   <tr>
     <td>Locate Open Lines</td>
-    <td><p>Serafin 2D/3D<br />2D Open Polylines</p></td>
+    <td><p>A) Serafin 2D/3D<br />B) 2D Open Polylines</p></td>
     <td>-</td>
   </tr>
   <tr>
     <td>Locate Polygons</td>
-    <td><p>Serafin 2D/3D<br />2D Polygons</p></td>
+    <td><p>A) Serafin 2D/3D<br />B) 2D Polygons</p></td>
     <td>-</td>
   </tr>
   <tr>
@@ -295,6 +295,46 @@ To load a Serafin file which is written by this tools, see `Write Serafin`.
     <td>Point Plot</td>
     <td></td>
     <td></td>
+  </tr>
+  <tr>
+    <td>Point Attribute Table</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>MultiVar Line Plot</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>MultiFrame Line Plot</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Project Lines Plot</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Vertical Cross Section</td>
+    <td><p>A) Serafin 3D<br />B) 2D Open Polylines</p></td>
+    <td>
+      <ul>
+        <li>select variable</li>
+        <li>select section</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Vertical Temporal Profile 3D<td>
+    <td><p>A) Serafin 3D<br />B) 2D Points</p></td>
+    <td>
+      <ul>
+        <li>select variable</li>
+        <li>select point</li>
+      </ul>
+    </td>
   </tr>
 </table>
 
