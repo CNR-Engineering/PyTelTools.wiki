@@ -131,7 +131,7 @@ To load a Serafin file which is written by this tools, see `Write Serafin`.
   <tr>
     <td>Add Rouse Numbers</td>
     <td>Serafin 2D</td>
-    <td>Fall velocity</td>
+    <td>Settling velocity</td>
     <td>Write Serafin</td>
   </tr>
   <tr>
@@ -211,9 +211,14 @@ To load a Serafin file which is written by this tools, see `Write Serafin`.
     <th>Output</th>
   </tr>
   <tr>
-    <td>Compute Arrival Duration</td>
+    <td>[[#Compute Arrival Duration]]</td>
     <td>Serafin 2D multiple frames</td>
-    <td></td>
+    <td>
+      <ul>
+        <li>Conditons on some variable</li>
+        <li>time format</li>
+      </ul>
+    </td>
     <td>Write Serafin</td>
   </tr>
   <tr>
@@ -300,3 +305,19 @@ To load a Serafin file which is written by this tools, see `Write Serafin`.
     <td></td>
   </tr>
 </table>
+
+## Calculations
+
+### Compute Arrival Duration
+[[https://github.com/CNR-Engineering/TelTools_media/blob/master/gui/png/workflow_compute_arrival_duration.png|alt=Compute Arrival Duration]]
+
+## Visualization
+
+### Show Mesh
+[[https://github.com/CNR-Engineering/TelTools_media/blob/master/gui/png/workflow_show_mesh.png|alt=Show Mesh]]
+
+### Visualize Scalars
+[[https://github.com/CNR-Engineering/TelTools_media/blob/master/gui/png/workflow_visualize_scalars.png|alt=Visualize Scalars]]
+
+### Visualize Vectors
+[[https://github.com/CNR-Engineering/TelTools_media/blob/master/gui/png/workflow_visualize_vectors.png|alt=Visualize Vectors]]
