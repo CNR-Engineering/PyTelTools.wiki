@@ -16,7 +16,7 @@
         * show/hide some points
         * tick frames (rendered with different color)
 
-[[https://github.com/CNR-Engineering/TelTools_media/blob/master/gui/png/Project_along_line_A.png|alt=Project along line A]]
-[[https://github.com/CNR-Engineering/TelTools_media/blob/master/gui/png/Project_along_line_B.png|alt=Project along line B]]
-[[https://github.com/CNR-Engineering/TelTools_media/blob/master/gui/png/Project_along_line_C.png|alt=Project along line C]]
-[[https://github.com/CNR-Engineering/TelTools_media/blob/master/gui/png/Project_along_line_D.png|alt=Project along line D]]
+[[https://github.com/CNR-Engineering/TelTools_media/blob/master/gui/png/Interpolate_along_line_A.png|alt=Interpolate along line A]]
+[[https://github.com/CNR-Engineering/TelTools_media/blob/master/gui/png/Interpolate_along_line_B.png|alt=Interpolate along line B]]
+[[https://github.com/CNR-Engineering/TelTools_media/blob/master/gui/png/Interpolate_along_line_C.png|alt=Interpolate along line C]]
+[[https://github.com/CNR-Engineering/TelTools_media/blob/master/gui/png/Interpolate_along_line_D.png|alt=Interpolate along line D]]
