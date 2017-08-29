@@ -2,7 +2,7 @@
     * [[Home]]
     * [[File formats]]
     * [[Notations of variables]]
-* Tools
+* [[Classic interface]]
     * [[Extract variables]]
     * [[Temporal analysis]]
     * [[Interpolate on points]]
