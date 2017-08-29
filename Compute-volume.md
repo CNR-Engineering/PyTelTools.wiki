@@ -2,6 +2,6 @@ Compute volumes defined by a upper and lower values in polygons for all frames. 
 
 Positive and negative volumes for each polygon can be computed in addition to the net volume.
 
-[[https://github.com/CNR-Engineering/TelTools_media/blob/master/gui/raw/Compute_volume_A.png|alt=Compute volume A]]
-[[https://github.com/CNR-Engineering/TelTools_media/blob/master/gui/raw/Compute_volume_Ba.png|alt=Compute volume Ba]]
-[[https://github.com/CNR-Engineering/TelTools_media/blob/master/gui/raw/Compute_volume_Bb.png|alt=Compute volume Bb]]
+[[https://github.com/CNR-Engineering/PyTelTools_media/blob/master/gui/raw/Compute_volume_A.png|alt=Compute volume A]]
+[[https://github.com/CNR-Engineering/PyTelTools_media/blob/master/gui/raw/Compute_volume_Ba.png|alt=Compute volume Ba]]
+[[https://github.com/CNR-Engineering/PyTelTools_media/blob/master/gui/raw/Compute_volume_Bb.png|alt=Compute volume Bb]]

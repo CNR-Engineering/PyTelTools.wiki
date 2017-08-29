@@ -49,4 +49,4 @@
 </table>
 
 # Compute Arrival Duration
-[[https://github.com/CNR-Engineering/TelTools_media/blob/master/gui/png/workflow_compute_arrival_duration.png|alt=Compute Arrival Duration]]
+[[https://github.com/CNR-Engineering/PyTelTools_media/blob/master/gui/png/workflow_compute_arrival_duration.png|alt=Compute Arrival Duration]]

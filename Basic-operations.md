@@ -56,7 +56,7 @@
 </table>
 
 ## Select Variables
-Computable variables are presented with their equation in a [[separate document (PDF)|https://github.com/CNR-Engineering/TelTools_media/blob/master/latex/equations.pdf]].
+Computable variables are presented with their equation in a [[separate document (PDF)|https://github.com/CNR-Engineering/PyTelTools_media/blob/master/latex/equations.pdf]].
 Abbreviations used in the document are described in [[notations of variables|Notations of variables]].
 
 ## Add Transformation

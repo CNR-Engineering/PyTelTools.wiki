@@ -1,6 +1,6 @@
 This page presents notations and abbreviation used by the software. The unique **variable identifier** corresponds to the column varID of tables below.
 
-Computable variables are presented with their equation in a [[separate document (PDF)|https://github.com/CNR-Engineering/TelTools_media/blob/master/latex/equations.pdf]]. See also [[Extract variables]].
+Computable variables are presented with their equation in a [[separate document (PDF)|https://github.com/CNR-Engineering/PyTelTools_media/blob/master/latex/equations.pdf]]. See also [[Extract variables]].
 
 # 2D Variables
 

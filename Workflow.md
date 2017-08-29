@@ -11,7 +11,6 @@ Two tabs for a more complete automation:
 # List of tools
 See pages for each category:
 * [[Input/Output]]
-* [[Input/Output]]
 * [[Basic operations]]
 * [[Operators]]
 * [[Calculations]]

@@ -6,7 +6,7 @@ Compute maximum, minimum or mean at all nodes for a set of variables on a serie 
 Mean computation correponds to **arithmetic mean** and is only relevant in case of constant time step between frames.
 
 Variables defining a **vector field** are considered together to extract values (on each direction) when the magnitude is maximum (or minimal).
-_Vector field variables are defined in [slf/misc.py](https://github.com/CNR-Engineering/TelTools/blob/master/slf/misc.py)._
+_Vector field variables are defined in [slf/misc.py](https://github.com/CNR-Engineering/PyTelTools/blob/master/slf/misc.py)._
 
 # Arrival/Duration
 Compute time of arrival and duration at all nodes of a set of conditions.

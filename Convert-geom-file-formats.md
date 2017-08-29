@@ -89,5 +89,5 @@ For a given input file format and depending on the output file format, some **pa
 Lines can be **resampled by maximum length** with a **constant** value or an **attribute** (whose value may vary from each line). Each resampled line corresponds to  its original points populated with intermediate points to insure that all consecutive points are less distant than the maximum length (maximum length could not be less or equal to zero).
 
 # Interface
-[[https://github.com/CNR-Engineering/TelTools_media/blob/master/gui/png/Convert_geom_files_Points_A.png|alt=Convert geom files A]]
-[[https://github.com/CNR-Engineering/TelTools_media/blob/master/gui/png/Convert_geom_files_Points_B.png|alt=Convert geom files B]]
+[[https://github.com/CNR-Engineering/PyTelTools_media/blob/master/gui/png/Convert_geom_files_Points_A.png|alt=Convert geom files A]]
+[[https://github.com/CNR-Engineering/PyTelTools_media/blob/master/gui/png/Convert_geom_files_Points_B.png|alt=Convert geom files B]]

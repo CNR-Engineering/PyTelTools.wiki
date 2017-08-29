@@ -11,10 +11,10 @@
     * manual [B2] = specify a subset of arbitrary frames
 * write <a href="File formats#Serafin">2D Serafin file</a> [C]
 
-[[https://github.com/CNR-Engineering/TelTools_media/blob/master/gui/png/Extract_variables_A.png|alt=Extract variables A]]
-[[https://github.com/CNR-Engineering/TelTools_media/blob/master/gui/png/Extract_variables_B.png|alt=Extract variables B]]
-[[https://github.com/CNR-Engineering/TelTools_media/blob/master/gui/png/Extract_variables_C.png|alt=Extract variables C]]
+[[https://github.com/CNR-Engineering/PyTelTools_media/blob/master/gui/png/Extract_variables_A.png|alt=Extract variables A]]
+[[https://github.com/CNR-Engineering/PyTelTools_media/blob/master/gui/png/Extract_variables_B.png|alt=Extract variables B]]
+[[https://github.com/CNR-Engineering/PyTelTools_media/blob/master/gui/png/Extract_variables_C.png|alt=Extract variables C]]
 
 # Computable variables
-Computable variables are presented with their equation in a [[separate document (PDF)|https://github.com/CNR-Engineering/TelTools_media/blob/master/latex/equations.pdf]].
+Computable variables are presented with their equation in a [[separate document (PDF)|https://github.com/CNR-Engineering/PyTelTools_media/blob/master/latex/equations.pdf]].
 Abbreviations used in the document are described in [[notations of variables|Notations of variables]].

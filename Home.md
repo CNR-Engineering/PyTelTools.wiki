@@ -1,6 +1,6 @@
-Installation and usage procedure are described on [README](https://github.com/CNR-Engineering/TelTools/blob/master/README.md).
+Installation and usage procedure are described on [README](https://github.com/CNR-Engineering/PyTelTools/blob/master/README.md).
 
-Developper documentation is provided online at https://cnr-engineering.github.io/TelTools/.
+Developper documentation is provided online at https://cnr-engineering.github.io/PyTelTools/.
 
 
 # List of tools
