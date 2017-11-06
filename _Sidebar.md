@@ -2,6 +2,7 @@
     * [[Home]]
     * [[File formats]]
     * [[Notations of variables]]
+* [[Command line]]
 * [[Classic interface]]
     * [[Extract variables]]
     * [[Temporal analysis]]

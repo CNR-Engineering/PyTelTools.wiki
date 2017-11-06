@@ -5,9 +5,7 @@ Installation and usage procedure are described on [README](https://github.com/CN
 
 Developper documentation is provided online at https://cnr-engineering.github.io/PyTelTools/.
 
-### Two interfaces
+### Three interfaces
+* [[Command line]] (in progress): invoke script from command line interface
 * [[Classic interface]]: performs unique task
 * [[Workflow]]: automates multiple tasks
-
-
-

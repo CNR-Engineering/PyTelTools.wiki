@@ -36,6 +36,12 @@
     <td>Serafin 2D/3D single frame</td>
   </tr>
   <tr>
+    <td>Select Single Frame</td>
+    <td>Serafin 2D</td>
+    <td>Layer number</td>
+    <td>Serafin 3D</td>
+  </tr>
+  <tr>
     <td>Add Rouse Numbers</td>
     <td>Serafin 2D</td>
     <td>Settling velocity</td>

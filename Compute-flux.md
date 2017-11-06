@@ -98,3 +98,8 @@ Depending on variables which are in input Serafin files, following flux computat
 	</tr>
 </table>
 * is the index of the sediment in case of multi-class approch.
+
+> :information_source: **Solid** fluxes are also expressed in **m3/s** and correspond to the volume of solids (i.e. without void).
+
+> :warn: Some solid flux computation correspond to the maximum sediment transport capacity.
+> Therefore beware of the meaning of the variables which are used for the flux computation.
