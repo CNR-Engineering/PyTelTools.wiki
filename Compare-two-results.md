@@ -3,7 +3,7 @@ Brier Skill Score
 
 Ratio between modelled evolution and measured evolution.
 
-![BSS](http://mathurl.com/ydeud6de.png)
+![BSS](http://mathurl.com/yc5gaffu.png)
 
 * ![Zm](http://mathurl.com/y8jr8vqg.png) : modelled bottom
 * ![Zt](http://mathurl.com/yd8f6ky8.png) : target bottom
