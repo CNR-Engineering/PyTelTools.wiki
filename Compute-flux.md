@@ -17,11 +17,18 @@ Depending on variables which are in input Serafin files, following flux computat
 		<th>Unit</th>
 	</tr>
 	<tr>
+		<td>-</td>
+		<td>H</td>
+		<td>-</td>
+		<td>Cross sectional area</td>
+		<td>m²</td>
+	</tr>
+	<tr>
 		<td>(U, V)</td>
 		<td>H</td>
 		<td>-</td>
 		<td rowspan="4">Liquid flux</td>
-		<td rowspan="4">m3/s</td>
+		<td rowspan="4">m³/s</td>
 	</tr>
 	<tr>
 		<td>(I, J)</td>
@@ -43,7 +50,7 @@ Depending on variables which are in input Serafin files, following flux computat
 		<td>-</td>
 		<td>-</td>
 		<td rowspan="3">Total solid flux</td>
-		<td rowspan="3">m3/s</td>
+		<td rowspan="3">m³/s</td>
 	</tr>
 	<tr>
 		<td>-</td>
@@ -60,7 +67,7 @@ Depending on variables which are in input Serafin files, following flux computat
 		<td>-</td>
 		<td>-</td>
 		<td rowspan="3">Bed load solid flux</td>
-		<td rowspan="3">m3/s</td>
+		<td rowspan="3">m³/s</td>
 	</tr>
 	<tr>
 		<td>-</td>
@@ -77,7 +84,7 @@ Depending on variables which are in input Serafin files, following flux computat
 		<td>-</td>
 		<td>-</td>
 		<td rowspan="3">Suspension solid flux</td>
-		<td rowspan="3">m3/s</td>
+		<td rowspan="3">m³/s</td>
 	</tr>
 	<tr>
 		<td>-</td>
