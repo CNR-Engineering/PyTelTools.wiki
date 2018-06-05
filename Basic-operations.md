@@ -18,9 +18,9 @@
     <td>Serafin 2D/3D</td>
   </tr>
   <tr>
-    <td>Select Single Time</td>
+    <td>Select Single Frame</td>
     <td>Serafin 2D/3D</td>
-    <td>-</td>
+    <td>Frame</td>
     <td>Serafin 2D/3D single frame</td>
   </tr>
   <tr>
@@ -37,9 +37,15 @@
   </tr>
   <tr>
     <td>Select Single Frame</td>
-    <td>Serafin 2D</td>
-    <td>Layer number</td>
     <td>Serafin 3D</td>
+    <td>Layer number</td>
+    <td>Serafin 2D</td>
+  </tr>
+  <tr>
+    <td>Vertical Aggregation</td>
+    <td>Serafin 3D</td>
+    <td>Operation (among mean, min and max)</td>
+    <td>Serafin 2D</td>
   </tr>
   <tr>
     <td>Add Rouse Numbers</td>
