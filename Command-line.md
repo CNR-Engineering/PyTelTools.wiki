@@ -1,6 +1,8 @@
 Available **command line** scripts are:
 * [pyteltools_gui.py](#pyteltools_guipy)
+* [slf_3d_to_2d.py](#slf_3d_to_2dpy)
 * [slf_base.py](#slf_basepy)
+* [slf_bottom_friction.py](#slf_bottom_frictionpy)
 * [slf_flux2d.py](#slf_flux2dpy)
 * [slf_int2d.py](#slf_int2dpy)
 * [slf_last.py](#slf_lastpy)
@@ -23,11 +25,42 @@ ________________________________________________________________________________
                         select and open corresponding GUI (default: None)
 ```
 
+# slf_3d_to_2d.py
+```
+usage: write_cli_usage.py [--shift X Y]
+                          (--layer 1 | --aggregation {max,min,mean})
+                          [--vars {B,S,H} [{B,S,H} ...]] [-f] [-v]
+                          in_slf out_slf
+
+________________________________________________________________________________
+
+Perform a vertical operation on a 3D results file to get 2D
+________________________________________________________________________________
+
+~> Positional and compulsory arguments:
+  in_slf                Serafin input filename
+  out_slf               Serafin output filename
+
+~> Optional arguments:
+  --shift X Y           translation (x_distance, y_distance) (default: None)
+  --layer 1             layer number (1=lower, nb_planes=upper) (default:
+                        None)
+  --aggregation {max,min,mean}
+                        operation over the vertical (default: None)
+  --vars {B,S,H} [{B,S,H} ...]
+                        variable(s) deduced from Z (default: [])
+
+~> General optional arguments:
+  -f, --force           force output overwrite (default: False)
+  -v, --verbose         increase output verbosity (default: False)
+```
+
 # slf_base.py
 ```
-usage: write_cli_usage.py [--shift X Y] [--var2del VA [VB ...]]
-                          [--var2add VA [VB ...]] [--ech ECH] [--start START]
-                          [--end END] [-f] [-v]
+usage: write_cli_usage.py [--shift X Y] [--set_mesh_origin X Y]
+                          [--var2del VA [VB ...]] [--var2add VA [VB ...]]
+                          [--friction_law {0,1,2,3}] [--ech ECH]
+                          [--start START] [--end END] [-f] [-v]
                           in_slf out_slf
 
 ________________________________________________________________________________
@@ -44,6 +77,8 @@ ________________________________________________________________________________
 
 ~> Optional arguments:
   --shift X Y           translation (x_distance, y_distance) (default: None)
+  --set_mesh_origin X Y
+                        Mesh origin coordinates (x, y) (default: None)
 
 ~> Serafin variables (optional):
   See variables abbrevations on https://github.com/CNR-Engineering/PyTelTools/wiki/Notations-of-variables
@@ -52,11 +87,51 @@ ________________________________________________________________________________
                         variable(s) to delete (default: [])
   --var2add VA [VB ...]
                         variable(s) to add (default: [])
+  --friction_law {0,1,2,3}
+                        friction law identifier: 0=Chézy, 1=Strickler,
+                        2=Manning, 3=Nikuradse (default: 1)
 
 ~> Temporal operations (optional):
   --ech ECH             frequency sampling of input (default: 1)
   --start START         minimum time (in seconds) (default: -inf)
   --end END             maximum time (in seconds) (default: inf)
+
+~> General optional arguments:
+  -f, --force           force output overwrite (default: False)
+  -v, --verbose         increase output verbosity (default: False)
+```
+
+# slf_bottom_friction.py
+```
+usage: write_cli_usage.py [--in_strickler_zones IN_STRICKLER_ZONES]
+                          [--in_strickler_attr IN_STRICKLER_ATTR]
+                          [--friction_law {0,1,2,3}] [-f] [-v]
+                          in_slf out_slf out_csv in_polygons
+
+________________________________________________________________________________
+
+Compute bottom friction force on multiple zones
+
+Outputs:
+* write a SerafinOutput variables : 'W', 'US', 'TAU'
+* write the values in stdout
+________________________________________________________________________________
+
+~> Positional and compulsory arguments:
+  in_slf                Serafin input filename
+  out_slf               Serafin output filename
+  out_csv               output csv file
+  in_polygons           polygons file (*.shp)
+
+~> Optional arguments:
+  --in_strickler_zones IN_STRICKLER_ZONES
+                        strickler zones file (*.shp) (default: None)
+  --in_strickler_attr IN_STRICKLER_ATTR
+                        attribute to read strickler values
+                        `--in_stricker_zone` (default: None)
+  --friction_law {0,1,2,3}
+                        friction law identifier: 0=Chézy, 1=Strickler,
+                        2=Manning, 3=Nikuradse (default: 1)
 
 ~> General optional arguments:
   -f, --force           force output overwrite (default: False)
