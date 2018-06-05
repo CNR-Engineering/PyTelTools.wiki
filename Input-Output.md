@@ -50,6 +50,12 @@ To load a Serafin file which is written by this tools, see `Write Serafin` below
     <th>Output</th>
   </tr>
   <tr>
+    <td>Write CSV</td>
+    <td>Serafin 2D</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+  <tr>
     <td>Write LandXML</td>
     <td>Serafin 2D single frame and single variable</td>
     <td>-</td>
