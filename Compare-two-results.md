@@ -1,13 +1,21 @@
-## BSS
-Brier Skill Score
+For the Mathematical definitions, see the document: https://github.com/CNR-Engineering/PyTelTools_media/blob/master/latex/mathematical_definitions.pdf.
 
-Ratio between modelled evolution and measured evolution.
+## Some criteria
+- **MSD** = Mean signed deviation (can be negative)
+- **MAD** = Mean absolute deviation (≥0)
+- **RMSD** = Root mean square deviation (≥0)
+
+## EWSD (Element-Wise signed deviation)
+Plot the probability density function of the deviation distribution.
+
+## BSS (Brier Skill Score)
+The BSS corresponds to the ratio between modelled evolution and measured evolution.
 
 ![BSS](http://mathurl.com/yc5gaffu.png)
 
-* ![Zm](http://mathurl.com/y8jr8vqg.png) : modelled bottom
-* ![Zt](http://mathurl.com/yd8f6ky8.png) : target bottom
-* ![Z0](http://mathurl.com/y9b2tqce.png) : initial bottom
+* ![Zm](http://mathurl.com/y8jr8vqg.png) : modelled bottom (test file at specified frame)
+* ![Zt](http://mathurl.com/yd8f6ky8.png) : target bottom (reference file)
+* ![Z0](http://mathurl.com/y9b2tqce.png) : initial bottom (test file at first frame)
 
 | BSS       | Quality     |
 | --------- | ----------- |
