@@ -12,6 +12,7 @@ Plot the probability density function of the deviation distribution.
 The BSS corresponds to the ratio between modelled evolution and measured evolution.
 
 ![BSS](http://mathurl.com/yc5gaffu.png)
+![BSS](https://latex.codecogs.com/gif.latex?BSS&space;=&space;1&space;-&space;\frac{\int_{\omega}^{&space;}&space;(Z_m&space;-&space;Z_t)^{2}}{&space;\int_{\omega}^{&space;}&space;(Z_0&space;-&space;Z_t)^{2}})
 
 * ![Zm](http://mathurl.com/y8jr8vqg.png) : modelled bottom (test file at specified frame)
 * ![Zt](http://mathurl.com/yd8f6ky8.png) : target bottom (reference file)
