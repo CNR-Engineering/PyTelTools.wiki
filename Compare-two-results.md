@@ -13,8 +13,8 @@ The BSS corresponds to the ratio between modelled evolution and measured evoluti
 
 ![BSS](https://latex.codecogs.com/gif.latex?BSS%20%3D%201%20-%20%5Cfrac%7B%5Cint_%7B%5Comega%7D%5E%7B%20%7D%20%28Z_m%20-%20Z_t%29%5E%7B2%7D%20ds%7D%7B%20%5Cint_%7B%5Comega%7D%5E%7B%20%7D%20%28Z_0%20-%20Z_t%29%5E%7B2%7D%20ds%7D)
 
-* ![Zm](http://mathurl.com/y8jr8vqg.png) : modelled bottom (test file at specified frame)
-* ![Zt](http://mathurl.com/yd8f6ky8.png) : target bottom (reference file)
+* ![Zm](http://mathurl.com/y8jr8vqg.png) : target bottom (reference file)
+* ![Zt](http://mathurl.com/yd8f6ky8.png) : modelled bottom (test file at specified frame)
 * ![Z0](http://mathurl.com/y9b2tqce.png) : initial bottom (test file at first frame)
 
 | BSS       | Quality     |
