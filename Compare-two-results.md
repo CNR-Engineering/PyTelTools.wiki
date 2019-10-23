@@ -11,7 +11,7 @@ Plot the probability density function of the deviation distribution.
 ## BSS (Brier Skill Score)
 The BSS corresponds to the ratio between modelled evolution and measured evolution.
 
-![BSS](<a href="https://www.codecogs.com/eqnedit.php?latex=BSS&space;=&space;1&space;-&space;\frac{\int_{\omega}^{&space;}&space;(Z_m&space;-&space;Z_t)^{2}&space;ds}{&space;\int_{\omega}^{&space;}&space;(Z_0&space;-&space;Z_t)^{2}&space;ds}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?BSS&space;=&space;1&space;-&space;\frac{\int_{\omega}^{&space;}&space;(Z_m&space;-&space;Z_t)^{2}&space;ds}{&space;\int_{\omega}^{&space;}&space;(Z_0&space;-&space;Z_t)^{2}&space;ds}" title="BSS = 1 - \frac{\int_{\omega}^{ } (Z_m - Z_t)^{2} ds}{ \int_{\omega}^{ } (Z_0 - Z_t)^{2} ds}" /></a>)
+![BSS]<a href="https://www.codecogs.com/eqnedit.php?latex=BSS&space;=&space;1&space;-&space;\frac{\int_{\omega}^{&space;}&space;(Z_m&space;-&space;Z_t)^{2}&space;ds}{&space;\int_{\omega}^{&space;}&space;(Z_0&space;-&space;Z_t)^{2}&space;ds}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?BSS&space;=&space;1&space;-&space;\frac{\int_{\omega}^{&space;}&space;(Z_m&space;-&space;Z_t)^{2}&space;ds}{&space;\int_{\omega}^{&space;}&space;(Z_0&space;-&space;Z_t)^{2}&space;ds}" title="BSS = 1 - \frac{\int_{\omega}^{ } (Z_m - Z_t)^{2} ds}{ \int_{\omega}^{ } (Z_0 - Z_t)^{2} ds}" /></a>
 
 * ![Zm](http://mathurl.com/y8jr8vqg.png) : modelled bottom (test file at specified frame)
 * ![Zt](http://mathurl.com/yd8f6ky8.png) : target bottom (reference file)
