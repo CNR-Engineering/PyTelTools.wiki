@@ -3,7 +3,9 @@
 * select [flux computation](#possible-flux-computations) (and specify optional time sampling)
 * export temporal fluxes
 
-Polylines are numbered from the input file order starting at 1.
+Conventions:
+* polylines are numbered from the input file order starting at 1
+* flux thourgh a cross-section is positive if it is designed from left to right bank (ie. cross-section normal vector is oriented at 90° of the original cross-section in the anticlockwise direction)
 
 ## Possible flux computations
 
